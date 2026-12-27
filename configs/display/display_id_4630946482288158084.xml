@@ -6,14 +6,120 @@
 <displayConfiguration>
     <!-- Display.getName(): tells apps which screen is which. -->
     <name>Bottom screen</name>
+    <!-- This panel is much brighter than the top one at the same backlight value. The curve
+         gives the backlight that matches the top screen at each brightness. It is the correction
+         AYN's firmware applies to this screen (Thor.20261211.192957, LocalDisplayAdapter). From
+         90% up this panel is at its maximum. The nits are nominal. -->
     <screenBrightnessMap>
         <point>
             <value>0.0</value>
             <nits>2.0</nits>
+            <brightness>0.0</brightness>
         </point>
         <point>
-            <value>1.0</value>
-            <nits>500.0</nits>
+            <value>0.0040</value>
+            <nits>3.99</nits>
+            <brightness>0.002</brightness>
+        </point>
+        <point>
+            <value>0.0043</value>
+            <nits>4.13</nits>
+            <brightness>0.05</brightness>
+        </point>
+        <point>
+            <value>0.0082</value>
+            <nits>6.06</nits>
+            <brightness>0.10</brightness>
+        </point>
+        <point>
+            <value>0.0171</value>
+            <nits>10.53</nits>
+            <brightness>0.15</brightness>
+        </point>
+        <point>
+            <value>0.0315</value>
+            <nits>17.69</nits>
+            <brightness>0.20</brightness>
+        </point>
+        <point>
+            <value>0.0516</value>
+            <nits>27.71</nits>
+            <brightness>0.25</brightness>
+        </point>
+        <point>
+            <value>0.0778</value>
+            <nits>40.76</nits>
+            <brightness>0.30</brightness>
+        </point>
+        <point>
+            <value>0.1105</value>
+            <nits>57.01</nits>
+            <brightness>0.35</brightness>
+        </point>
+        <point>
+            <value>0.1498</value>
+            <nits>76.61</nits>
+            <brightness>0.40</brightness>
+        </point>
+        <point>
+            <value>0.1963</value>
+            <nits>99.75</nits>
+            <brightness>0.45</brightness>
+        </point>
+        <point>
+            <value>0.2502</value>
+            <nits>126.58</nits>
+            <brightness>0.50</brightness>
+        </point>
+        <point>
+            <value>0.3118</value>
+            <nits>157.27</nits>
+            <brightness>0.55</brightness>
+        </point>
+        <point>
+            <value>0.3815</value>
+            <nits>191.99</nits>
+            <brightness>0.60</brightness>
+        </point>
+        <point>
+            <value>0.4596</value>
+            <nits>230.90</nits>
+            <brightness>0.65</brightness>
+        </point>
+        <point>
+            <value>0.5465</value>
+            <nits>274.16</nits>
+            <brightness>0.70</brightness>
+        </point>
+        <point>
+            <value>0.6425</value>
+            <nits>321.96</nits>
+            <brightness>0.75</brightness>
+        </point>
+        <point>
+            <value>0.7479</value>
+            <nits>374.44</nits>
+            <brightness>0.80</brightness>
+        </point>
+        <point>
+            <value>0.8630</value>
+            <nits>431.79</nits>
+            <brightness>0.85</brightness>
+        </point>
+        <point>
+            <value>0.9369</value>
+            <nits>468.59</nits>
+            <brightness>0.88</brightness>
+        </point>
+        <point>
+            <value>0.9883</value>
+            <nits>494.16</nits>
+            <brightness>0.90</brightness>
+        </point>
+        <point>
+            <value>1.0000</value>
+            <nits>500.00</nits>
+            <brightness>1.00</brightness>
         </point>
     </screenBrightnessMap>
     <densityMapping>
