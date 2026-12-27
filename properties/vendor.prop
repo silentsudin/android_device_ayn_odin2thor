@@ -14,11 +14,12 @@ vendor.display.disable_dynamic_fps=1
 # one rate (see its display config).
 ro.surface_flinger.set_idle_timer_ms=1000
 ro.surface_flinger.set_touch_timer_ms=200
-# Start composing 12 ms before a 120 Hz frame is shown, not 15.7 ms: input reaches
-# the screen 6 to 8 ms sooner. From 11 ms down, games near the GPU's limit get more
-# late frames. The early and GPU composition durations keep the longer time from
-# the common tree.
-debug.sf.late.sf.duration.120=12000000
+# Start composing 11.2 ms before a 120 Hz frame is shown, not 15.7 ms. Together with the
+# app duration (13.7 ms) this must stay below 25 ms, three 120 Hz frames: SurfaceFlinger
+# rounds the sum up to whole frames to size the apps' buffer queues, so input reaches the
+# screen a frame (8 ms) sooner. The early and GPU composition durations keep the longer
+# time from the common tree.
+debug.sf.late.sf.duration.120=11200000
 
 # Graphics
 ro.surface_flinger.game_default_frame_rate_override=120
