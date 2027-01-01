@@ -5,9 +5,11 @@
 -->
 <display-settings>
     <config identifier="0" />
+    <!-- The bottom screen has no system bars: the clock, notifications and navigation stay on
+         the top screen. It still runs home and shows its own keyboard. -->
     <display
         name="local:4630946482288158084"
         isHomeSupported="true"
-        shouldShowSystemDecors="true"
+        shouldShowSystemDecors="false"
         shouldShowIme="true" />
 </display-settings>
