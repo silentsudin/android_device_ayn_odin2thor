@@ -23,6 +23,9 @@
     <!-- Whether device supports double tap to wake -->
     <bool name="config_supportDoubleTapWake">true</bool>
 
+    <!-- Don't wake the screen when unplugging USB (e.g., with the lid closed) -->
+    <bool name="config_unplugTurnsOnScreen">false</bool>
+
     <!-- AOSP's default names com.android.server.location.ComprehensiveCountryDetector, but the
          class lives in ...location.countrydetector, so loading it fails on every boot and the
          service falls back to the same class. Name it correctly. -->
